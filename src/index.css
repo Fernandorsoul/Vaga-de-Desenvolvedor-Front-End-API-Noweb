@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities; 
+
+:root {
+  display: flex;
+  justify-content: center;
+ 
+}
+body {
+  display: flex;
+ 
+
+}
+header {
+  
+  display: flex;
+  justify-content: space-between ;
+  
+  
+}
+nav {
+  display: flex;
+  align-items: center;
+
+  justify-content: space-between;
+  gap: 1rem;
+  border:2px solid red;
+}
+#searchbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  margin: 10px;
+  
+
+  button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 20px;
+  padding: 10px 20px;
+  background-color: #BFF747;
+  color: #121212; ;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #BFF747; 
+
+
+
+}
+
+.Hero{
+  display: flex;
+  margin-top: 50px;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid red;
+}
+
+}
